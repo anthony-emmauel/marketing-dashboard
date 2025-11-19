@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Abandoned Cart Recovery</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="page">
+      <!-- Header -->
+      <header class="page-header container">
+        <div>
+          <h1>Abandoned Cart Recovery</h1>
+          <p class="text-muted">Track and recover abandoned shopping carts</p>
+        </div>
+      </header>
+
+      <section class="container">
+        <!-- Metrics -->
+        <section class="metrics-grid">
+          <article class="metric-card">
+            <p class="metric-label">Abandoned Carts</p>
+            <p class="metric-value">247</p>
+            <p class="metric-change metric-up">+12.5% from last week</p>
+          </article>
+
+          <article class="metric-card">
+            <p class="metric-label">Recovery Rate</p>
+            <p class="metric-value">34.2%</p>
+            <p class="metric-change metric-up">+5.3% from last week</p>
+          </article>
+
+          <article class="metric-card">
+            <p class="metric-label">Revenue at Risk</p>
+            <p class="metric-value">$45,231</p>
+            <p class="metric-change metric-down">-8.1% from last week</p>
+          </article>
+
+          <article class="metric-card">
+            <p class="metric-label">Total Recoveries</p>
+            <p class="metric-value">84</p>
+            <p class="metric-change metric-up">+18.2% from last week</p>
+          </article>
+        </section>
+
+        <!-- Recent carts -->
+        <section class="table-section">
+          <header class="section-header">
+            <h2>Recent Abandoned Carts</h2>
+            <p class="text-muted small">
+              Monitor customer activity and email campaign performance
+            </p>
+          </header>
+
+          <div class="card">
+            <div class="table-wrapper">
+              <table class="carts-table">
+                <thead>
+                  <tr>
+                    <th>Customer</th>
+                    <th>Products</th>
+                    <th>Cart Value</th>
+                    <th>Last Activity</th>
+                    <th>Email Status</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>
+                      <div class="customer-cell">
+                        <span class="customer-name">Sarah Johnson</span>
+                        <span class="customer-email">sarah.j@email.com</span>
+                      </div>
+                    </td>
+                    <td>
+                      <div class="product-stack">
+                        <div class="product-thumb yellow"></div>
+                        <div class="product-thumb blue"></div>
+                      </div>
+                    </td>
+                    <td>$174.98</td>
+                    <td>2 hours ago</td>
+                    <td><span class="badge badge-opened">Opened</span></td>
+                  </tr>
+
+                  <tr>
+                    <td>
+                      <div class="customer-cell">
+                        <span class="customer-name">Michael Chen</span>
+                        <span class="customer-email">m.chen@email.com</span>
+                      </div>
+                    </td>
+                    <td>
+                      <div class="product-stack">
+                        <div class="product-thumb gray"></div>
+                        <div class="product-thumb orange"></div>
+                      </div>
+                    </td>
+                    <td>$129.99</td>
+                    <td>5 hours ago</td>
+                    <td><span class="badge badge-clicked">Clicked</span></td>
+                  </tr>
+
+                  <tr>
+                    <td>
+                      <div class="customer-cell">
+                        <span class="customer-name">Emma Wilson</span>
+                        <span class="customer-email">emma.w@email.com</span>
+                      </div>
+                    </td>
+                    <td>
+                      <div class="product-stack">
+                        <div class="product-thumb green"></div>
+                        <div class="product-thumb gray"></div>
+                      </div>
+                    </td>
+                    <td>$106.98</td>
+                    <td>1 day ago</td>
+                    <td><span class="badge badge-sent">Sent</span></td>
+                  </tr>
+
+                  <tr>
+                    <td>
+                      <div class="customer-cell">
+                        <span class="customer-name">James Rodriguez</span>
+                        <span class="customer-email"
+                          >j.rodriguez@email.com</span
+                        >
+                      </div>
+                    </td>
+                    <td>
+                      <div class="product-stack">
+                        <div class="product-thumb brown"></div>
+                        <div class="product-thumb beige"></div>
+                      </div>
+                    </td>
+                    <td>$64.98</td>
+                    <td>1 day ago</td>
+                    <td><span class="badge badge-opened">Opened</span></td>
+                  </tr>
+
+                  <tr>
+                    <td>
+                      <div class="customer-cell">
+                        <span class="customer-name">Lisa Anderson</span>
+                        <span class="customer-email">lisa.a@email.com</span>
+                      </div>
+                    </td>
+                    <td>
+                      <div class="product-stack">
+                        <div class="product-thumb navy"></div>
+                        <div class="product-thumb light"></div>
+                      </div>
+                    </td>
+                    <td>$79.99</td>
+                    <td>2 days ago</td>
+                    <td><span class="badge badge-not-sent">Not Sent</span></td>
+                  </tr>
+
+                  <tr>
+                    <td>
+                      <div class="customer-cell">
+                        <span class="customer-name">David Kim</span>
+                        <span class="customer-email">d.kim@email.com</span>
+                      </div>
+                    </td>
+                    <td>
+                      <div class="product-stack">
+                        <div class="product-thumb teal"></div>
+                        <div class="product-thumb dark"></div>
+                      </div>
+                    </td>
+                    <td>$349.98</td>
+                    <td>3 days ago</td>
+                    <td><span class="badge badge-sent">Sent</span></td>
+                  </tr>
+
+                  <tr>
+                    <td>
+                      <div class="customer-cell">
+                        <span class="customer-name">Rachel Green</span>
+                        <span class="customer-email">rachel.g@email.com</span>
+                      </div>
+                    </td>
+                    <td>
+                      <div class="product-stack">
+                        <div class="product-thumb white"></div>
+                        <div class="product-thumb gray"></div>
+                      </div>
+                    </td>
+                    <td>$159.99</td>
+                    <td>4 days ago</td>
+                    <td><span class="badge badge-clicked">Clicked</span></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+      </section>
+    </main>
+  </body>
+</html>
